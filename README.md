@@ -41,6 +41,10 @@ php artisan boost:install
 
 Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
 
+## Docker
+
+Run the full stack (Nginx, PHP 8.3, MySQL, queue worker) with **Docker Compose**. See **[docker/README.md](docker/README.md)** for setup and `make help` for common commands.
+
 ## Contributing
 
 Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
